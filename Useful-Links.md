@@ -8,6 +8,9 @@ A superb I2C sniffer for the RP2040 Raspberry PI Pico
 ## [Visual Studio Code](https://code.visualstudio.com/)
 A great way to edit and run your PI python scripts from your PC.
 
+## [TCA8418 Chip Doc PDF](https://www.ti.com/lit/ds/symlink/tca8418.pdf)
+Very useful!
+
 # Hardware
 
 ## Adafruit TCA8418 Keypad Matrix and GPIO Expander Breakout - STEMMA QT / Qwiic
