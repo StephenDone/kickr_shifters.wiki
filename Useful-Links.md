@@ -9,7 +9,7 @@ A superb I2C sniffer for the RP2040 Raspberry PI Pico
 A great way to edit and run your PI python scripts from your PC.
 
 ## [TCA8418 Chip Doc PDF](https://www.ti.com/lit/ds/symlink/tca8418.pdf)
-Very useful!
+This is the chip that each KICKR shifter contains. Very useful!
 
 # Hardware
 
