@@ -1,6 +1,12 @@
+## Introduction
 This page details how to build your own shifter module.
 
+The KICKR bike has three shifter ports, two of which are used by the standard shifters. It turns out that you can plug a third shifter into the remaining port. This can be another left or right shifter. 
+
 All you need is an [[Adafruit TCA4818 Module | Useful-Links#adafruit-tca8418-keypad-matrix-and-gpio-expander-breakout---stemma-qt--qwiic]], some 10k resistors and your choice of SPST normally open, non-latching switches - like a door bell switch!
+
+### Wacky Idea Note:
+You cannot plug more than one shifter into a single port by using any kind of simple cable splitter etc - don't try this. Whilst the shifters use an I2C bus to communicate, and I2C supports multiple slave devices (i.e. shifters), due to the chip used all shifters have the same I2C address. This is because the key scan chip uses a fixed address that cannot be changed. If you don't get out much (quite possible, since it's literally why you bought a KICKR bike!), you could make this work by emulating the keyboard scan chip in software with with say a PI Pico as I2C slave, then connect two shifters to the PI Pico on separate I2C connections with the PI as master. You would then parallel the shifters 'virtually' in software. Or maybe I am just coming up with excuses to not do that long zone 2 ride :hot_face:
 
 ## Specification
 There need to be 10k pull-up resistors on pins C8, C9 and R2 to R7.
